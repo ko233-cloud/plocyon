@@ -1,0 +1,16 @@
+{
+  "id": "./plotnote.html",
+  "name": "Plocyon｜小説・脚本ノート",
+  "short_name": "Plocyon",
+  "description": "小説・脚本の構想と本文を整理するノート",
+  "lang": "ja",
+  "start_url": "./plotnote.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#426b54",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
